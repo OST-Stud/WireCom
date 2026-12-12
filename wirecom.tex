@@ -20,7 +20,7 @@
 \newcommand{\verweis}[2]{\small{(siehe auch \ref{#1}, #2 (S. \pageref{#1}))}}
 \newcommand{\verweiskurz}[1]{(\small{siehe \ref{#1}\normalsize)}}
 \newcommand{\subsubadd}[1]{\textcolor{black}{\mbox{#1}}}
-\newcommand{\formelbuch}[1]{$_{\textcolor{red}{\mbox{\small{S#1}}}}$}
+\renewcommand{\formelbuch}[1]{$_{\textcolor{red}{\mbox{\small{S#1}}}}$}
 
 \newcommand{\kuchling}[1]{$_{\textcolor{red}{\mbox{\small{Kuchling #1}}}}$}
 \newcommand{\stoecker}[1]{$_{\textcolor{orange}{\mbox{\small{Stöcker #1}}}}$}
@@ -54,8 +54,8 @@
 \usepackage{circuitikz}
 \usepackage{esdiff}
 \usepackage[utf8]{inputenc}
-\usepackage[ngerman]{babel,varioref}
-\usepackage[left=1cm,right=1cm,top=1cm,bottom=1cm,includeheadfoot]{geometry}
+\usepackage{varioref}
+\geometry{left=1cm,right=1cm,top=1cm,bottom=1cm,includeheadfoot}
 
 
 \tikzstyle{3x3mask}=[
@@ -65,7 +65,7 @@
 ]
 
 % Zeilenhöhe Tabellen:
-\newcommand{\arraystretchOriginal}{1.5}
+\renewcommand{\arraystretchOriginal}{1.5}
 \renewcommand{\arraystretch}{\arraystretchOriginal}
 
 \setlength{\parindent}{0pt}
